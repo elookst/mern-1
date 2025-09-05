@@ -2,5 +2,5 @@ This was referenced via the MongoDB website tutorial for getting started with ME
 
 The project was adjusted to fit current Tailwind CSS standards of reducing config.js files, so the general client architecture was initially developed with according to the Vite website.
 
-Link to original tutorial source:
+Link to original source:
 https://www.mongodb.com/resources/languages/mern-stack-tutorial
